@@ -6,6 +6,7 @@ CENT = Decimal("0.01")
 
 GUTSCHEINE = {
     "WILLKOMMEN10": Decimal("0.10"),
+    "TREUE5": Decimal("0.05"),
 }
 
 
