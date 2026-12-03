@@ -5,7 +5,7 @@ from decimal import ROUND_HALF_UP, Decimal
 CENT = Decimal("0.01")
 
 GUTSCHEINE = {
-    "WILLKOMMEN10": Decimal("0.10"),
+    "WILLKOMMEN20": Decimal("0.20"),
     "SOMMER15": Decimal("0.15"),
 }
 
