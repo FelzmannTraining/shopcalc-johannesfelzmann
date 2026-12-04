@@ -1,4 +1,4 @@
-# shopcalc
+# shopcalc TEST
 
 Preisrechner mit Gutscheinen – das Demo-Projekt für das Seminar **GitHub für EntwicklerInnen**.
 
